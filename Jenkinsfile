@@ -4,7 +4,7 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "abh-app"
-        PYTHON = "C:\\Users\\student\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        PYTHON = "C:\Users\student\AppData\Local\Microsoft\WindowsApps\python.exe"
     }
 
     stages {
